@@ -3,7 +3,7 @@
 A free VCV Rack 2 module by **NoiZee ToyZ**, part of **[SynTHBloK](https://github.com/NoiZeeToyZ/SynTHBloK)**.
 
 > **To use it, install SynTHBloK.** This repo shows the module's code, pictures and history. The module itself ships
-> in SynTHBloK 2.4.1, the one free plugin with all 31 NoiZee ToyZ modules, so it never shows up twice in your rack.
+> in SynTHBloK 2.4.3, the one free plugin with all 31 NoiZee ToyZ modules, so it never shows up twice in your rack.
 > In VCV Rack: **Library**, search **SynTHBloK**, **Add**. Or download it from the [SynTHBloK releases](https://github.com/NoiZeeToyZ/SynTHBloK/releases).
 
 <img src="images/Morph.png" height="380" alt="MORPH in VCV Rack">
@@ -52,7 +52,7 @@ Right-click a snapshot to glide there, save it, make it START or END, or clear i
 
 ## In this repo
 
-Module: **MORPH**. Code as in SynTHBloK 2.4.1:
+Module: **MORPH**. Code as in SynTHBloK 2.4.3:
 
 - [`src/BoldFont.hpp`](src/BoldFont.hpp)
 - [`src/FxEditScreen.hpp`](src/FxEditScreen.hpp)
@@ -63,7 +63,10 @@ Module: **MORPH**. Code as in SynTHBloK 2.4.1:
 - [`src/MorphLink.hpp`](src/MorphLink.hpp)
 - [`src/Morph_dsp.hpp`](src/Morph_dsp.hpp)
 - [`src/NztGrayKnob.hpp`](src/NztGrayKnob.hpp)
+- [`src/NztLook.hpp`](src/NztLook.hpp)
+- [`src/NztSoftKey.hpp`](src/NztSoftKey.hpp)
 - [`src/NztTitleFont.hpp`](src/NztTitleFont.hpp)
+- [`src/NztWordKey.hpp`](src/NztWordKey.hpp)
 - [`src/OledUi.hpp`](src/OledUi.hpp)
 - [`src/PolishTheme.hpp`](src/PolishTheme.hpp)
 - [`src/SharedSlot.hpp`](src/SharedSlot.hpp)
